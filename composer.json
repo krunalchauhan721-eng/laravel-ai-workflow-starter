@@ -1,0 +1,51 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "krunalchauhan/laravel-ai-workflow-starter",
+    "type": "project",
+    "description": "Enterprise Laravel 11 + MySQL architecture starter for idempotent AI agent workflows, multi-provider LLM adapters, webhooks, and run telemetry.",
+    "keywords": [
+        "laravel",
+        "php",
+        "mysql",
+        "ai-agents",
+        "workflow-automation",
+        "enterprise-architecture"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.9"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.13",
+        "nunomaduro/collision": "^8.1",
+        "phpunit/phpunit": "^11.0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": [
+            "@php artisan test"
+        ],
+        "lint": [
+            "./vendor/bin/pint --test"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
