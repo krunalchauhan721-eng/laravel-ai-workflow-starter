@@ -6,13 +6,13 @@ use App\Domain\Workflows\Enums\AiProvider;
 use App\Domain\Workflows\Enums\RunStatus;
 use App\Domain\Workflows\Models\Workflow;
 use App\Models\User;
-use Illuminate\Foundation\Testing\DatabaseTruncation;
+use Illuminate\Foundation\Testing\DatabaseMigrations;
 use Illuminate\Support\Facades\Hash;
 use Tests\TestCase;
 
 final class WorkflowApiTest extends TestCase
 {
-    use DatabaseTruncation;
+    use DatabaseMigrations;
 
     public function test_admin_can_create_and_trigger_sandbox_workflow(): void
     {

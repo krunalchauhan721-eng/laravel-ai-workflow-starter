@@ -5,12 +5,12 @@ namespace Tests\Feature;
 use App\Domain\Workflows\Enums\AiProvider;
 use App\Domain\Workflows\Models\Workflow;
 use App\Domain\Workflows\Models\WorkflowRun;
-use Illuminate\Foundation\Testing\DatabaseTruncation;
+use Illuminate\Foundation\Testing\DatabaseMigrations;
 use Tests\TestCase;
 
 final class WebhookIdempotencyTest extends TestCase
 {
-    use DatabaseTruncation;
+    use DatabaseMigrations;
 
     public function test_signed_webhook_executes_once_per_idempotency_key(): void
     {

@@ -8,12 +8,12 @@ use App\Domain\Workflows\Enums\RunStatus;
 use App\Domain\Workflows\Models\Workflow;
 use App\Domain\Workflows\Models\WorkflowRun;
 use DomainException;
-use Illuminate\Foundation\Testing\DatabaseTruncation;
+use Illuminate\Foundation\Testing\DatabaseMigrations;
 use Tests\TestCase;
 
 final class ApproveWorkflowRunActionTest extends TestCase
 {
-    use DatabaseTruncation;
+    use DatabaseMigrations;
 
     public function test_it_transitions_awaiting_approval_run_to_completed(): void
     {
