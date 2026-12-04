@@ -1,6 +1,6 @@
 # Laravel AI Workflow Starter
 
-Enterprise **Laravel 11**, **PHP 8.3**, and **MySQL** architecture starter for **idempotent AI agent workflows**, **multi-provider LLM adapters**, **signed webhook ingestion**, **human-in-the-loop approvals**, and **run telemetry**.
+Enterprise **Laravel 12**, **PHP 8.3**, and **MySQL** architecture starter for **idempotent AI agent workflows**, **multi-provider LLM adapters**, **signed webhook ingestion**, **human-in-the-loop approvals**, and **run telemetry**.
 
 Designed as the backend counterpart to [AgentFlow Studio](https://github.com/krunalchauhan721-eng/agentflow-studio), demonstrating clean domain boundaries beyond basic MVC.
 

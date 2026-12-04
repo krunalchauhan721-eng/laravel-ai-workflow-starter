@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "krunalchauhan/laravel-ai-workflow-starter",
     "type": "project",
-    "description": "Enterprise Laravel 11 + MySQL architecture starter for idempotent AI agent workflows, multi-provider LLM adapters, webhooks, and run telemetry.",
+    "description": "Enterprise Laravel 12 + MySQL architecture starter for idempotent AI agent workflows, multi-provider LLM adapters, webhooks, and run telemetry.",
     "keywords": [
         "laravel",
         "php",
@@ -14,12 +14,12 @@
     "license": "MIT",
     "require": {
         "php": "^8.2",
-        "laravel/framework": "^11.9"
+        "laravel/framework": "^12.0"
     },
     "require-dev": {
-        "laravel/pint": "^1.13",
-        "nunomaduro/collision": "^8.1",
-        "phpunit/phpunit": "^11.0.1"
+        "laravel/pint": "^1.18",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^11.5"
     },
     "autoload": {
         "psr-4": {
