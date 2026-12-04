@@ -26,5 +26,8 @@ jobs:
       - name: Lint PHP syntax
         run: find app bootstrap config database routes tests -name "*.php" -exec php -l {} +
 
+      - name: Prepare environment file
+        run: cp .env.example .env
+
       - name: Run PHPUnit test suite
-        run: php artisan test
+        run: php artisan test --display-warnings
